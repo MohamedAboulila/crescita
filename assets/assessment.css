@@ -221,3 +221,6 @@ body{background:var(--paper);color:var(--ink)}
   .site-header .icon-btn{width:32px;height:32px}
   .site-header .lang-btn{min-width:40px;font-size:11.5px}
 }
+
+/* keep each nav label on one line so the row scrolls instead of wrapping */
+.site-header .nav a{white-space:nowrap}
