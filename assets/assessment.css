@@ -195,3 +195,22 @@ body{background:var(--paper);color:var(--ink)}
 
 /* On the dark surface the navy disc disappears; use the lightened-disc mark. */
 [data-theme="dark"] img[src$="crescita-mark.svg"]{content:url("crescita-mark-dark.svg")}
+
+/* shared header: identical markup and behaviour to the home page */
+.site-header .head{display:flex;align-items:center;gap:18px;min-height:76px}
+.site-header .brand{margin-inline-end:auto;gap:10px;font-weight:500}
+.site-header .nav{display:flex;align-items:center;gap:clamp(14px,2vw,26px);font-size:13.5px;color:var(--muted)}
+.site-header .nav a{padding-block:6px;transition:color .18s}
+.site-header .nav a:hover{color:var(--ink)}
+.site-header .head-tools{display:flex;align-items:center;gap:8px}
+.icon-btn{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:transparent;transition:color .18s,border-color .18s}
+.icon-btn:hover{color:var(--ink);border-color:var(--line-strong)}
+.lang-btn{width:auto;min-width:44px;padding-inline:10px;font-size:12px;font-weight:600;letter-spacing:.04em}
+@media(max-width:760px){
+  .site-header .head{min-height:0;padding-block:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"brand tools" "nav nav";align-items:center;gap:10px 12px}
+  .site-header .brand{grid-area:brand;margin-inline-end:0}
+  .site-header .head-tools{grid-area:tools;justify-self:end}
+  .site-header .nav{grid-area:nav;width:100%;gap:18px;overflow-x:auto;padding-block-end:2px;font-size:13px;scrollbar-width:none}
+  .site-header .nav::-webkit-scrollbar{display:none}
+}

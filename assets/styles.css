@@ -202,8 +202,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .step p{grid-column:2}
 }
 @media(max-width:760px){
-  .head{min-height:0;padding-block:12px;flex-wrap:wrap;gap:10px}
-  .nav{order:3;width:100%;gap:16px;overflow-x:auto;padding-block-end:2px;font-size:13px;scrollbar-width:none}
+  .head{min-height:0;padding-block:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;
+        grid-template-areas:"brand tools" "nav nav";align-items:center;gap:10px 12px}
+  .brand{grid-area:brand;margin-inline-end:0}
+  .head-tools{grid-area:tools;justify-self:end}
+  .nav{grid-area:nav;width:100%;gap:18px;overflow-x:auto;padding-block-end:2px;font-size:13px;scrollbar-width:none}
   .nav::-webkit-scrollbar{display:none}
   .head .btn-primary{display:none}
   .hero{padding-block:34px 40px}
