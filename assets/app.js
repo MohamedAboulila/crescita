@@ -21,6 +21,10 @@
     });
   }
 
+  // ?theme=dark|light forces a theme for a link or a screenshot.
+  const forcedTheme = new URLSearchParams(location.search).get("theme");
+  if (forcedTheme === "dark" || forcedTheme === "light") applyTheme(forcedTheme);
+
   function currentTheme() {
     return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
