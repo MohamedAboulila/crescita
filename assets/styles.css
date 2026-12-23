@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .brand img{width:32px;height:32px;flex:none}
 .brand-name{font-family:var(--display);font-size:24px;line-height:1;letter-spacing:.01em}
 .nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px);font-size:13.5px;color:var(--muted)}
-.nav a{position:relative;padding-block:6px;transition:color .18s}
+.nav a{position:relative;padding-block:6px;transition:color .18s;white-space:nowrap}
 .nav a:hover{color:var(--ink)}
 .nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:inline-start;transition:transform .22s}
 .nav a:hover::after{transform:scaleX(1)}
