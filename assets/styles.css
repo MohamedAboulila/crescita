@@ -223,3 +223,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* On the dark surface the navy disc disappears; use the lightened-disc mark. */
 [data-theme="dark"] img[src$="crescita-mark.svg"]{content:url("crescita-mark-dark.svg")}
+
+/* PHONE-TOOLS: keep the two pills compact so they never force a third row */
+@media(max-width:760px){
+  .head-tools{gap:6px}
+  .icon-btn{width:32px;height:32px}
+  .lang-btn{min-width:40px;font-size:11.5px}
+}

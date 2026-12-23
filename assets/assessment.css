@@ -214,3 +214,10 @@ body{background:var(--paper);color:var(--ink)}
   .site-header .nav{grid-area:nav;width:100%;gap:18px;overflow-x:auto;padding-block-end:2px;font-size:13px;scrollbar-width:none}
   .site-header .nav::-webkit-scrollbar{display:none}
 }
+
+/* PHONE-TOOLS: keep the two pills compact so they never force a third row */
+@media(max-width:760px){
+  .site-header .head-tools{gap:6px}
+  .site-header .icon-btn{width:32px;height:32px}
+  .site-header .lang-btn{min-width:40px;font-size:11.5px}
+}
