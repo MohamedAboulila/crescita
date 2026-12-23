@@ -192,3 +192,6 @@ body{background:var(--paper);color:var(--ink)}
 [data-theme="dark"] .assessment-interstitial{background:#0F2134}
 [data-theme="dark"] .assessment-result-cta{background:#0F2134}
 [data-theme="dark"] .assessment-progress-track{background:#1B2C40}
+
+/* On the dark surface the navy disc disappears; use the lightened-disc mark. */
+[data-theme="dark"] img[src$="crescita-mark.svg"]{content:url("crescita-mark-dark.svg")}
